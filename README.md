@@ -81,10 +81,3 @@ docker compose exec backend pytest -v
 ```
 
 ---
-
-## Documentación adicional
-
-- [Principios SOLID](file:///c:/Users/justi/Documents/Universidad/Aplicaciones%20Distribuidas/Unidad%202/Examen%202do%20Parcial/inventory-manager/docs/DOCUMENTACION_SOLID.md)
-- [Demostración ACID](file:///c:/Users/justi/Documents/Universidad/Aplicaciones%20Distribuidas/Unidad%202/Examen%202do%20Parcial/inventory-manager/docs/ACID_DEMO.md)
-- [Observabilidad con Logfire](file:///c:/Users/justi/Documents/Universidad/Aplicaciones%20Distribuidas/Unidad%202/Examen%202do%20Parcial/inventory-manager/docs/OBSERVABILIDAD.md)
-- [Guía de Exposición (15 min)](file:///c:/Users/justi/Documents/Universidad/Aplicaciones%20Distribuidas/Unidad%202/Examen%202do%20Parcial/inventory-manager/docs/GUIA_EXPOSICION.md)
